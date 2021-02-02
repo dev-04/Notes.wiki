@@ -28,6 +28,9 @@ kubectl apply -f [yaml-file]
 #### Command that edit pod details
 kubectl edit pod [pod-name]
 
+#### Command that deletes the pod
+kubectl delete pod [pod-name]
+
 
 
 

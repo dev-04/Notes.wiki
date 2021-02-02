@@ -15,7 +15,6 @@ kubectl get [object-name] (object-name : can be either be pods,node etc.)
 kubectl describe node <node-name>
 
 
-
 ## Creating a Pod
 Pod - basic building block of any application running in Kubernetes. A pod consists of one or more containers and a set of resources shared by those containers
 
@@ -41,6 +40,8 @@ kubectl create namespace my-ns
 #### Command that creates the pod inside the namespace
 kubectl create -f [yaml-file] (namespace entry must be present inside metadata tag in the yaml file)
 
+#### Command that list the pod inside a specific namespace
+kubectl get pod [pod-name] -n [namespace] 
 
 ### Miscellaneous
 Spec : Desired state of an object <br/>

@@ -32,7 +32,14 @@ kubectl edit pod [pod-name]
 kubectl delete pod [pod-name]
 
 
+## Namespaces
+For creating a pod inside a namespace, we first need to create a namespace and then run the pod creation command. <br>
 
+#### Command that creates the namespace
+kubectl create namespace my-ns 
+
+#### Command that creates the pod inside the namespace
+kubectl create -f [yaml-file] (namespace entry must be present inside metadata tag in the yaml file)
 
 
 ### Miscellaneous

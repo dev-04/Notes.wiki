@@ -22,7 +22,11 @@ Pod - basic building block of any application running in Kubernetes. A pod consi
 #### Command that helps you to create a pod
 kubectl create -f [yaml-file]
 
+#### Command that helps you update a pod
+kubectl apply -f [yaml-file]
 
+#### Command that edit pod details
+kubectl edit pod [pod-name]
 
 
 
